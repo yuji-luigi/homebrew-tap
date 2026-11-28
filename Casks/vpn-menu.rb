@@ -7,7 +7,7 @@ cask "vpn-menu" do
   desc "Menu bar companion for the VPN OpenVPN client"
   homepage "https://github.com/yuji-luigi/vpn/tree/main/macos"
 
-  depends_on arch: :arm64, macos: ">= :ventura", formula: "openvpn"
+  depends_on arch: :arm64, macos: :ventura, formula: "openvpn"
 
   app "VPN Menu.app"
 

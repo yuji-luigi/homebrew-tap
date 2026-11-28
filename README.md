@@ -7,6 +7,9 @@ brew install yuji-luigi/tap/vpn
 brew install --cask yuji-luigi/tap/vpn-menu
 ```
 
+If Homebrew asks you to trust the third-party packages, run `brew tap yuji-luigi/tap` and then
+`brew trust --formula yuji-luigi/tap/vpn` and/or `brew trust --cask yuji-luigi/tap/vpn-menu` before retrying.
+
 The app bundles a CLI, so it doesn't require the standalone formula. Both use Homebrew OpenVPN and
 read your own trusted `~/vpn/*.ovpn` profiles. The app requires macOS 13 or later. It is ad-hoc signed,
 not notarized; if macOS blocks first launch and you trust the release, use **System Settings →
